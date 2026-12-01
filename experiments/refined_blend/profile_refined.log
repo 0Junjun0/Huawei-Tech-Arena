@@ -1,0 +1,12 @@
+
+========== REFINED MODEL PROFILE ==========
+feature_extraction     mean=   6.81 ms | median=   6.08 ms | P95=  10.81 ms
+unweighted_onnx        mean=   0.89 ms | median=   0.81 ms | P95=   1.24 ms
+balanced_onnx          mean=   0.78 ms | median=   0.70 ms | P95=   1.04 ms
+blend_and_decode       mean=   5.10 ms | median=   4.51 ms | P95=   6.69 ms
+full_run               mean=  18.72 ms | median=  12.39 ms | P95=  24.92 ms
+
+Blend weights: 90% unweighted + 10% balanced
+Stay bonus: 2.75
+Class weights: [0.9       2.1187937 0.9      ]
+Files profiled: 12

@@ -1,0 +1,10 @@
+[PASS] AST single-thread check passed for: ['submission_model.py']
+[PASS] Audited 85 recordings across 35 subjects in 11.04s.
+
+[PASS] Dataset audit: 85 recordings
+[PASS] ADM_Base & output schema valid.
+[INFO] Peak Python RAM: 8.98 MB (Limit: 4096 MB)
+[INFO] Local 50-run MET:  42.54 ms (Min: 21.93 ms, Max: 145.21 ms)
+[INFO] Calibrated Server MET (~1.3x): 55.30 ms -> Speed: 16.31 / 20.00
+[WARN] oof_metrics.json not found; run train_model.py first.
+[INFO] In-Sample Sanity F1 (12-file check): 0.7976
